@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+health_connect.db
+uploads/*
+!uploads/.gitkeep
+.DS_Store
